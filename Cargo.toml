@@ -1,0 +1,11 @@
+[package]
+name = "moon-help"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+serenity = { version = "0.12.5", features = ["client", "gateway", "model", "rustls_backend"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+serde_json = "1"
+dotenvy = "0.15"
